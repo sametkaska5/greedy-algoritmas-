@@ -29,7 +29,7 @@ python kumeleme.py       # algoritmanın kendi kendine testi
 4. **KÜMELE** düğmesine basın. Sonuçlar şöyle görüntülenir:
    - *Sonuçlar* paneli: çalışma süresi (adım adım), her kümedeki nokta sayısı
    - *Veri Tablosu*: her satırın küme numarası (`Küme` sütunu)
-   - 1-) Orijinal Veri*, 2-) Kümeleme Sonucu*, 3-) Graf Görünümü* (kenarlar aç/kapa)
+   - 1-) Orijinal Veri , 2-) Kümeleme Sonucu , 3-) Graf Görünümü (kenarları aç/kapa)
 5. Küme üyelikleri CSV olarak, grafikler PNG olarak kaydedilebilir.
 
 **Nokta sayısı (n)** kutusundan kümelemede kullanılacak nokta sayısı seçilebilir (varsayılan: en çok 1000). Toplamdan az nokta seçilirse **sabit rastgele alt küme** kullanılır: tohum (seed) 42, yerine koymadan seçilir; aynı n her zaman aynı noktaları verir. Toplam nokta sayısına eşitse tüm veri kullanılır.
