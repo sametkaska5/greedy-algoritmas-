@@ -18,7 +18,6 @@ Dil: **Python 3** (arayüz: Tkinter, grafikler: matplotlib)
 ```
 python veri_indir.py     # veri kümelerini veri/ klasörüne indirir (bir kez)
 python app.py            # masaüstü uygulaması
-python deney.py          # rapor için toplu deneyler -> sonuclar/ klasörü
 python kumeleme.py       # algoritmanın kendi kendine testi
 ```
 
@@ -42,8 +41,9 @@ python kumeleme.py       # algoritmanın kendi kendine testi
 | `kumeleme.py` | Uzaklık metrikleri, ölçekleme, **Kruskal kümeleme** (hazır MST/clustering kütüphanesi yok) |
 | `veri.py` | CSV/TXT okuma, ayırıcı ve başlık algılama, sayısal sütun bulma, alt küme seçimi |
 | `app.py` | Tkinter masaüstü arayüzü |
-| `deney.py` | Toplu deneyler, ölçeklenebilirlik ölçümü, rapor görselleri |
 | `veri_indir.py` | Veri kümelerini indirme |
+| `Teknik_Rapor_Son.pdf` | Algoritma açıklaması, sözde kod, karmaşıklık analizi ve deneysel sonuçları içeren teknik rapor |
+| `sonuçlar.xlsx` / `tablo ve görseller.docx` | Deneysel sonuç tabloları ve kümeleme görselleri |
 
 ## Kaynaklar
 
